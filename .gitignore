@@ -1,0 +1,4 @@
+.local-test/
+dist/
+__pycache__/
+*.pyc

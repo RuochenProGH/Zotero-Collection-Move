@@ -1,0 +1,19 @@
+{
+  "addons": {
+    "collection-move@local.invalid": {
+      "updates": [
+        {
+          "version": "1.1.0",
+          "update_link": "https://github.com/RuochenProGH/Zotero-Collection-Move/releases/download/v1.1.0/zotero-collection-move-1.1.0.xpi",
+          "update_hash": "sha256:4e2210e07ee871fb0a0435be234df6feb0de6d2ee9bccd8fdc02ae2b3732671b",
+          "applications": {
+            "zotero": {
+              "strict_min_version": "10.0.8",
+              "strict_max_version": "10.0.8"
+            }
+          }
+        }
+      ]
+    }
+  }
+}
